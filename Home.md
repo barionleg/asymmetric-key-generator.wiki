@@ -3,6 +3,8 @@
 
 see releases apps:  https://github.com/barionleg/asymmetric-key-generator/releases/tag/v0.5.3 
 
+online version need uRp_📆  u₽p_date ...
+
 https://barionleg.github.io/asymmetric-key-generator/assets/html/index.html
 
 ![image](https://github.com/user-attachments/assets/f9611e0c-2fcd-4cf5-9dd8-e866aaf4f0fe)
