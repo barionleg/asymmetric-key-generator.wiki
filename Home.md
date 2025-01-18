@@ -11,3 +11,5 @@ https://barionleg.github.io/asymmetric-key-generator/assets/html/index.html
 
 
 https://www.binance.com/ru/support/faq/как-сгенерировать-пару-ключей-ed25519-для-отправки-api-запросов-на-binance-6b9a63f1e3384cf48a2eedb82767a69a?hl=ru
+
+![image](https://github.com/user-attachments/assets/ca6e860b-e1d2-490e-a5ff-461bccbb44c2)
