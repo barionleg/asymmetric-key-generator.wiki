@@ -1,5 +1,6 @@
-[Welcome to the asymmetric-key-generator wiki!
-](https://github.com/barionleg/asymmetric-key-generator/wiki/)
+[Welcome to the asymmetric-key-generator wiki!](https://github.com/barionleg/asymmetric-key-generator/wiki/)
+
+lokalt: G:\Clones_github\Asimkey_4_binance_generator
 
 # # RSA key generator whatchuPp doom<Y on .html (hიмuкР тбЛис МенДе Лёв) 
 
